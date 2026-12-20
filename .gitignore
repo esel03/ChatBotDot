@@ -1,0 +1,9 @@
+.venv/
+.uv-cache/
+.npm-cache/
+__pycache__/
+data/
+.env
+node_modules/
+dist/
+.vercel/
